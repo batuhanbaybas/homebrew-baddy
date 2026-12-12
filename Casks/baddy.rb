@@ -9,7 +9,7 @@ cask "baddy" do
   desc "Review AI-agent-written code line by line"
   homepage "https://github.com/batuhanbaybas/baddy"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "baddy.app"
 
